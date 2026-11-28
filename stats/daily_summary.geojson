@@ -47,7 +47,7 @@
       "properties": {
         "date": "10/30/2026",
         "metric": "max_rainfall_24hr",
-        "value": 66.9,
+        "value": 61.6,
         "station": "ประจวบคีรีขันธ์",
         "province": "ประจวบคีรีขันธ์"
       }
@@ -1529,6 +1529,57 @@
         "value": 25.7,
         "station": "นครศรีธรรมราช",
         "province": "นครศรีธรรมราช"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.04833,
+          19.93139
+        ]
+      },
+      "properties": {
+        "date": "11/29/2026",
+        "metric": "min_temp",
+        "value": 12.1,
+        "station": "ดอยอ่างขาง",
+        "province": "เชียงใหม่"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.56,
+          13.72639
+        ]
+      },
+      "properties": {
+        "date": "11/29/2026",
+        "metric": "max_temp",
+        "value": 27.8,
+        "station": "กรุงเทพมหานคร",
+        "province": "กรุงเทพมหานคร"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.15194,
+          9.13556
+        ]
+      },
+      "properties": {
+        "date": "11/29/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 24.2,
+        "station": "สุราษฎร์ธานี",
+        "province": "สุราษฎร์ธานี"
       }
     }
   ]

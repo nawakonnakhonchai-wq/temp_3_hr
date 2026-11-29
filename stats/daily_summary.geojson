@@ -23,16 +23,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.74728,
-          17.86511
+          100.03889,
+          15.37417
         ]
       },
       "properties": {
         "date": "10/30/2026",
         "metric": "max_temp",
-        "value": 35.2,
-        "station": "หนองคาย",
-        "province": "หนองคาย"
+        "value": 29.1,
+        "station": "อุทัยธานี",
+        "province": "อุทัยธานี"
       }
     },
     {
@@ -1570,16 +1570,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.94722,
-          8.53778
+          100.05,
+          9.46667
         ]
       },
       "properties": {
         "date": "11/29/2026",
         "metric": "max_rainfall_24hr",
-        "value": 79.5,
-        "station": "นครศรีธรรมราช",
-        "province": "นครศรีธรรมราช"
+        "value": 138.2,
+        "station": "เกาะสมุย",
+        "province": "สุราษฎร์ธานี"
       }
     }
   ]

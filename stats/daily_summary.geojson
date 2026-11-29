@@ -13,7 +13,7 @@
       "properties": {
         "date": "10/30/2026",
         "metric": "min_temp",
-        "value": 18.7,
+        "value": 19.5,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -40,16 +40,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.83333,
-          11.83333
+          100.2793,
+          16.79481
         ]
       },
       "properties": {
         "date": "10/30/2026",
         "metric": "max_rainfall_24hr",
-        "value": 61.6,
-        "station": "ประจวบคีรีขันธ์",
-        "province": "ประจวบคีรีขันธ์"
+        "value": 29.4,
+        "station": "พิษณุโลก",
+        "province": "พิษณุโลก"
       }
     },
     {
@@ -1553,16 +1553,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.56,
-          13.72639
+          98.31444,
+          8.145
         ]
       },
       "properties": {
         "date": "11/29/2026",
         "metric": "max_temp",
-        "value": 27.8,
-        "station": "กรุงเทพมหานคร",
-        "province": "กรุงเทพมหานคร"
+        "value": 33.3,
+        "station": "ภูเก็ต (ศูนย์ฯ)",
+        "province": "ภูเก็ต"
       }
     },
     {
@@ -1570,16 +1570,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.15194,
-          9.13556
+          99.94722,
+          8.53778
         ]
       },
       "properties": {
         "date": "11/29/2026",
         "metric": "max_rainfall_24hr",
-        "value": 24.2,
-        "station": "สุราษฎร์ธานี",
-        "province": "สุราษฎร์ธานี"
+        "value": 79.5,
+        "station": "นครศรีธรรมราช",
+        "province": "นครศรีธรรมราช"
       }
     }
   ]

@@ -47,7 +47,7 @@
       "properties": {
         "date": "10/31/2026",
         "metric": "max_rainfall_24hr",
-        "value": 29.4,
+        "value": 28.6,
         "station": "พิษณุโลก",
         "province": "พิษณุโลก"
       }
@@ -1553,16 +1553,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.80194,
-          13.16167
+          102.88333,
+          11.76667
         ]
       },
       "properties": {
         "date": "11/30/2026",
         "metric": "max_temp",
-        "value": 27.7,
-        "station": "เกาะสีชัง",
-        "province": "ชลบุรี"
+        "value": 33.7,
+        "station": "ตราด",
+        "province": "ตราด"
       }
     },
     {
@@ -1577,7 +1577,7 @@
       "properties": {
         "date": "11/30/2026",
         "metric": "max_rainfall_24hr",
-        "value": 151.0,
+        "value": 153.0,
         "station": "เกาะสมุย",
         "province": "สุราษฎร์ธานี"
       }

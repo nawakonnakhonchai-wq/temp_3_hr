@@ -13,7 +13,7 @@
       "properties": {
         "date": "11/04/2026",
         "metric": "min_temp",
-        "value": 18.2,
+        "value": 19.0,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -23,16 +23,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.13236,
-          15.67183
+          99.52697,
+          16.48681
         ]
       },
       "properties": {
         "date": "11/04/2026",
         "metric": "max_temp",
-        "value": 34.2,
-        "station": "นครสวรรค์",
-        "province": "นครสวรรค์"
+        "value": 30.8,
+        "station": "กำแพงเพชร",
+        "province": "กำแพงเพชร"
       }
     },
     {
@@ -1529,6 +1529,57 @@
         "value": 65.5,
         "station": "ยะลา สกษ.",
         "province": "ยะลา"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.04833,
+          19.93139
+        ]
+      },
+      "properties": {
+        "date": "12/04/2026",
+        "metric": "min_temp",
+        "value": 19.3,
+        "station": "ดอยอ่างขาง",
+        "province": "เชียงใหม่"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.81667,
+          16.33333
+        ]
+      },
+      "properties": {
+        "date": "12/04/2026",
+        "metric": "max_temp",
+        "value": 35.0,
+        "station": "ท่าพระ สกษ.",
+        "province": "ขอนแก่น"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.81667,
+          6.41667
+        ]
+      },
+      "properties": {
+        "date": "12/04/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 94.2,
+        "station": "นราธิวาส",
+        "province": "นราธิวาส"
       }
     }
   ]

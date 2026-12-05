@@ -23,16 +23,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.78972,
-          16.46111
+          100.06056,
+          12.99944
         ]
       },
       "properties": {
         "date": "11/05/2026",
         "metric": "max_temp",
-        "value": 33.4,
-        "station": "ขอนแก่น",
-        "province": "ขอนแก่น"
+        "value": 30.2,
+        "station": "เพชรบุรี",
+        "province": "เพชรบุรี"
       }
     },
     {
@@ -40,16 +40,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.38333,
-          14.21667
+          102.8,
+          14.58333
         ]
       },
       "properties": {
         "date": "11/05/2026",
         "metric": "max_rainfall_24hr",
-        "value": 70.6,
-        "station": "นครนายก",
-        "province": "นครนายก"
+        "value": 55.8,
+        "station": "นางรอง",
+        "province": "บุรีรัมย์"
       }
     },
     {
@@ -1553,16 +1553,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.135,
-          12.735
+          103.5,
+          14.88333
         ]
       },
       "properties": {
         "date": "12/05/2026",
         "metric": "max_temp",
-        "value": 30.5,
-        "station": "ห้วยโป่ง สกษ.",
-        "province": "ระยอง"
+        "value": 35.2,
+        "station": "สุรินทร์",
+        "province": "สุรินทร์"
       }
     },
     {

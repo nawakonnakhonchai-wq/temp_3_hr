@@ -1553,16 +1553,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.605,
-          13.91917
+          101.135,
+          12.735
         ]
       },
       "properties": {
         "date": "12/05/2026",
         "metric": "max_temp",
-        "value": 28.9,
-        "station": "สนามบินดอนเมือง",
-        "province": "กรุงเทพมหานคร"
+        "value": 30.5,
+        "station": "ห้วยโป่ง สกษ.",
+        "province": "ระยอง"
       }
     },
     {

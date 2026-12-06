@@ -47,7 +47,7 @@
       "properties": {
         "date": "11/06/2026",
         "metric": "max_rainfall_24hr",
-        "value": 56.4,
+        "value": 56.2,
         "station": "นางรอง",
         "province": "บุรีรัมย์"
       }
@@ -1543,7 +1543,7 @@
       "properties": {
         "date": "12/06/2026",
         "metric": "min_temp",
-        "value": 16.2,
+        "value": 15.8,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -1553,16 +1553,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.605,
-          13.91917
+          100.59944,
+          13.37722
         ]
       },
       "properties": {
         "date": "12/06/2026",
         "metric": "max_temp",
-        "value": 28.9,
-        "station": "สนามบินดอนเมือง",
-        "province": "กรุงเทพมหานคร"
+        "value": 29.0,
+        "station": "นำร่อง",
+        "province": "สมุทรปราการ"
       }
     },
     {

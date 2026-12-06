@@ -11,57 +11,6 @@
         ]
       },
       "properties": {
-        "date": "11/06/2026",
-        "metric": "min_temp",
-        "value": 18.4,
-        "station": "ดอยอ่างขาง",
-        "province": "เชียงใหม่"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.59944,
-          13.37722
-        ]
-      },
-      "properties": {
-        "date": "11/06/2026",
-        "metric": "max_temp",
-        "value": 30.5,
-        "station": "นำร่อง",
-        "province": "สมุทรปราการ"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.62833,
-          14.79972
-        ]
-      },
-      "properties": {
-        "date": "11/06/2026",
-        "metric": "max_rainfall_24hr",
-        "value": 50.6,
-        "station": "ลพบุรี",
-        "province": "ลพบุรี"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          99.04833,
-          19.93139
-        ]
-      },
-      "properties": {
         "date": "11/07/2026",
         "metric": "min_temp",
         "value": 16.4,
@@ -1580,6 +1529,57 @@
         "value": 74.2,
         "station": "สงขลา",
         "province": "สงขลา"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.04833,
+          19.93139
+        ]
+      },
+      "properties": {
+        "date": "12/07/2026",
+        "metric": "min_temp",
+        "value": 11.0,
+        "station": "ดอยอ่างขาง",
+        "province": "เชียงใหม่"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.56,
+          13.72639
+        ]
+      },
+      "properties": {
+        "date": "12/07/2026",
+        "metric": "max_temp",
+        "value": 28.9,
+        "station": "กรุงเทพมหานคร",
+        "province": "กรุงเทพมหานคร"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.08333,
+          6.65
+        ]
+      },
+      "properties": {
+        "date": "12/07/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 30.8,
+        "station": "สตูล",
+        "province": "สตูล"
       }
     }
   ]

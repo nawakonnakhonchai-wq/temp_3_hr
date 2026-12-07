@@ -23,16 +23,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.81667,
-          16.33333
+          101.45833,
+          13.51556
         ]
       },
       "properties": {
         "date": "11/07/2026",
         "metric": "max_temp",
-        "value": 34.2,
-        "station": "ท่าพระ สกษ.",
-        "province": "ขอนแก่น"
+        "value": 34.0,
+        "station": "ฉะเชิงเทรา",
+        "province": "ฉะเชิงเทรา"
       }
     },
     {
@@ -1553,16 +1553,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.56,
-          13.72639
+          102.58333,
+          13.7
         ]
       },
       "properties": {
         "date": "12/07/2026",
         "metric": "max_temp",
-        "value": 28.9,
-        "station": "กรุงเทพมหานคร",
-        "province": "กรุงเทพมหานคร"
+        "value": 31.4,
+        "station": "อรัญประเทศ",
+        "province": "สระแก้ว"
       }
     },
     {
@@ -1570,16 +1570,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.08333,
-          6.65
+          98.25222,
+          8.68417
         ]
       },
       "properties": {
         "date": "12/07/2026",
         "metric": "max_rainfall_24hr",
-        "value": 30.8,
-        "station": "สตูล",
-        "province": "สตูล"
+        "value": 35.8,
+        "station": "ตะกั่วป่า",
+        "province": "พังงา"
       }
     }
   ]

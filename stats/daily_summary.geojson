@@ -11,60 +11,9 @@
         ]
       },
       "properties": {
-        "date": "11/07/2026",
-        "metric": "min_temp",
-        "value": 16.8,
-        "station": "ดอยอ่างขาง",
-        "province": "เชียงใหม่"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          101.45833,
-          13.51556
-        ]
-      },
-      "properties": {
-        "date": "11/07/2026",
-        "metric": "max_temp",
-        "value": 34.0,
-        "station": "ฉะเชิงเทรา",
-        "province": "ฉะเชิงเทรา"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          99.0025,
-          17.24389
-        ]
-      },
-      "properties": {
-        "date": "11/07/2026",
-        "metric": "max_rainfall_24hr",
-        "value": 91.0,
-        "station": "เขื่อนภูมิพล",
-        "province": "ตาก"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          99.04833,
-          19.93139
-        ]
-      },
-      "properties": {
         "date": "11/08/2026",
         "metric": "min_temp",
-        "value": 15.8,
+        "value": 16.7,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -91,16 +40,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.83333,
-          11.83333
+          99.94722,
+          8.53778
         ]
       },
       "properties": {
         "date": "11/08/2026",
         "metric": "max_rainfall_24hr",
-        "value": 87.8,
-        "station": "ประจวบคีรีขันธ์",
-        "province": "ประจวบคีรีขันธ์"
+        "value": 87.3,
+        "station": "นครศรีธรรมราช",
+        "province": "นครศรีธรรมราช"
       }
     },
     {
@@ -1576,6 +1525,57 @@
       },
       "properties": {
         "date": "12/07/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 35.8,
+        "station": "ตะกั่วป่า",
+        "province": "พังงา"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.04833,
+          19.93139
+        ]
+      },
+      "properties": {
+        "date": "12/08/2026",
+        "metric": "min_temp",
+        "value": 19.8,
+        "station": "ดอยอ่างขาง",
+        "province": "เชียงใหม่"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.60611,
+          13.66639
+        ]
+      },
+      "properties": {
+        "date": "12/08/2026",
+        "metric": "max_temp",
+        "value": 33.7,
+        "station": "กรุงเทพฯ บางนา สกษ.",
+        "province": "กรุงเทพมหานคร"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.25222,
+          8.68417
+        ]
+      },
+      "properties": {
+        "date": "12/08/2026",
         "metric": "max_rainfall_24hr",
         "value": 35.8,
         "station": "ตะกั่วป่า",

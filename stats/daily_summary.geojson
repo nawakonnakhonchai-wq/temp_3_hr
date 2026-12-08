@@ -11,57 +11,6 @@
         ]
       },
       "properties": {
-        "date": "11/08/2026",
-        "metric": "min_temp",
-        "value": 16.7,
-        "station": "ดอยอ่างขาง",
-        "province": "เชียงใหม่"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          104.77361,
-          17.44306
-        ]
-      },
-      "properties": {
-        "date": "11/08/2026",
-        "metric": "max_temp",
-        "value": 32.0,
-        "station": "นครพนม สกษ.",
-        "province": "นครพนม"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          99.94722,
-          8.53778
-        ]
-      },
-      "properties": {
-        "date": "11/08/2026",
-        "metric": "max_rainfall_24hr",
-        "value": 87.3,
-        "station": "นครศรีธรรมราช",
-        "province": "นครศรีธรรมราช"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          99.04833,
-          19.93139
-        ]
-      },
-      "properties": {
         "date": "11/09/2026",
         "metric": "min_temp",
         "value": 16.4,
@@ -1536,16 +1485,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.04833,
-          19.93139
+          98.93333,
+          16.75
         ]
       },
       "properties": {
         "date": "12/08/2026",
         "metric": "min_temp",
-        "value": 19.8,
-        "station": "ดอยอ่างขาง",
-        "province": "เชียงใหม่"
+        "value": 14.2,
+        "station": "ดอยมูเซอร์ สกษ.",
+        "province": "ตาก"
       }
     },
     {
@@ -1570,16 +1519,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          98.25222,
-          8.68417
+          99.25825,
+          8.57022
         ]
       },
       "properties": {
         "date": "12/08/2026",
         "metric": "max_rainfall_24hr",
-        "value": 35.8,
-        "station": "ตะกั่วป่า",
-        "province": "พังงา"
+        "value": 73.0,
+        "station": "พระแสง สอท.",
+        "province": "สุราษฎร์ธานี"
       }
     }
   ]

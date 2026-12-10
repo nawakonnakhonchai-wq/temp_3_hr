@@ -23,16 +23,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          102.88333,
-          11.76667
+          100.05,
+          9.46667
         ]
       },
       "properties": {
         "date": "11/10/2026",
         "metric": "max_temp",
-        "value": 33.8,
-        "station": "ตราด",
-        "province": "ตราด"
+        "value": 28.7,
+        "station": "เกาะสมุย",
+        "province": "สุราษฎร์ธานี"
       }
     },
     {
@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.605,
-          13.91917
+          101.15,
+          16.43333
         ]
       },
       "properties": {
         "date": "12/10/2026",
         "metric": "max_temp",
-        "value": 30.6,
-        "station": "สนามบินดอนเมือง",
-        "province": "กรุงเทพมหานคร"
+        "value": 35.5,
+        "station": "เพชรบูรณ์",
+        "province": "เพชรบูรณ์"
       }
     },
     {
@@ -1519,16 +1519,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.38333,
-          14.21667
+          100.76167,
+          13.51667
         ]
       },
       "properties": {
         "date": "12/10/2026",
         "metric": "max_rainfall_24hr",
-        "value": 72.4,
-        "station": "นครนายก",
-        "province": "นครนายก"
+        "value": 80.1,
+        "station": "สมุทรปราการ สกษ.",
+        "province": "สมุทรปราการ"
       }
     }
   ]

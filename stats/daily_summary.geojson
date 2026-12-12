@@ -23,16 +23,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.28333,
-          6.51667
+          100.56,
+          13.72639
         ]
       },
       "properties": {
         "date": "11/12/2026",
         "metric": "max_temp",
-        "value": 35.2,
-        "station": "ยะลา สกษ.",
-        "province": "ยะลา"
+        "value": 28.6,
+        "station": "กรุงเทพมหานคร",
+        "province": "กรุงเทพมหานคร"
       }
     },
     {
@@ -40,16 +40,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.05,
-          9.46667
+          99.94722,
+          8.53778
         ]
       },
       "properties": {
         "date": "11/12/2026",
         "metric": "max_rainfall_24hr",
-        "value": 93.5,
-        "station": "เกาะสมุย",
-        "province": "สุราษฎร์ธานี"
+        "value": 74.2,
+        "station": "นครศรีธรรมราช",
+        "province": "นครศรีธรรมราช"
       }
     },
     {
@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.05,
-          9.46667
+          100.605,
+          13.91917
         ]
       },
       "properties": {
         "date": "12/12/2026",
         "metric": "max_temp",
-        "value": 29.4,
-        "station": "เกาะสมุย",
-        "province": "สุราษฎร์ธานี"
+        "value": 32.0,
+        "station": "สนามบินดอนเมือง",
+        "province": "กรุงเทพมหานคร"
       }
     },
     {
@@ -1526,7 +1526,7 @@
       "properties": {
         "date": "12/12/2026",
         "metric": "max_rainfall_24hr",
-        "value": 59.5,
+        "value": 66.1,
         "station": "หนองคาย",
         "province": "หนองคาย"
       }

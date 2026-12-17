@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.60769,
-          7.18211
+          100.60611,
+          13.66639
         ]
       },
       "properties": {
         "date": "12/17/2026",
         "metric": "max_temp",
-        "value": 28.1,
-        "station": "สงขลา",
-        "province": "สงขลา"
+        "value": 33.8,
+        "station": "กรุงเทพฯ บางนา สกษ.",
+        "province": "กรุงเทพมหานคร"
       }
     },
     {

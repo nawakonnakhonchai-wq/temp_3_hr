@@ -1479,6 +1479,57 @@
         "station": "กำแพงเพชร",
         "province": "กำแพงเพชร"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.04833,
+          19.93139
+        ]
+      },
+      "properties": {
+        "date": "12/19/2026",
+        "metric": "min_temp",
+        "value": 15.1,
+        "station": "ดอยอ่างขาง",
+        "province": "เชียงใหม่"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.56,
+          13.72639
+        ]
+      },
+      "properties": {
+        "date": "12/19/2026",
+        "metric": "max_temp",
+        "value": 28.9,
+        "station": "กรุงเทพมหานคร",
+        "province": "กรุงเทพมหานคร"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.52697,
+          16.48681
+        ]
+      },
+      "properties": {
+        "date": "12/19/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 14.1,
+        "station": "กำแพงเพชร",
+        "province": "กำแพงเพชร"
+      }
     }
   ]
 }

@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.56,
-          13.72639
+          99.14333,
+          16.87833
         ]
       },
       "properties": {
         "date": "12/18/2026",
         "metric": "max_temp",
-        "value": 29.8,
-        "station": "กรุงเทพมหานคร",
-        "province": "กรุงเทพมหานคร"
+        "value": 35.1,
+        "station": "ตาก",
+        "province": "ตาก"
       }
     },
     {
@@ -1519,16 +1519,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.0,
-          8.35931
+          100.75,
+          18.86667
         ]
       },
       "properties": {
         "date": "12/18/2026",
         "metric": "max_rainfall_24hr",
-        "value": 2.2,
-        "station": "นครศรีธรรมราช สกษ.",
-        "province": "นครศรีธรรมราช"
+        "value": 3.6,
+        "station": "น่าน สกษ.",
+        "province": "น่าน"
       }
     }
   ]

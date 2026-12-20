@@ -1479,6 +1479,57 @@
         "station": "นครศรีธรรมราช",
         "province": "นครศรีธรรมราช"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.061,
+          17.12503
+        ]
+      },
+      "properties": {
+        "date": "12/21/2026",
+        "metric": "min_temp",
+        "value": 13.0,
+        "station": "สกลนคร สกษ.",
+        "province": "สกลนคร"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.08333,
+          6.65
+        ]
+      },
+      "properties": {
+        "date": "12/21/2026",
+        "metric": "max_temp",
+        "value": 28.4,
+        "station": "สตูล",
+        "province": "สตูล"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.94722,
+          8.53778
+        ]
+      },
+      "properties": {
+        "date": "12/21/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 56.9,
+        "station": "นครศรีธรรมราช",
+        "province": "นครศรีธรรมราช"
+      }
     }
   ]
 }

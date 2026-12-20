@@ -13,7 +13,7 @@
       "properties": {
         "date": "11/20/2026",
         "metric": "min_temp",
-        "value": 16.7,
+        "value": 19.4,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -47,7 +47,7 @@
       "properties": {
         "date": "11/20/2026",
         "metric": "max_rainfall_24hr",
-        "value": 95.4,
+        "value": 65.8,
         "station": "นครศรีธรรมราช สกษ.",
         "province": "นครศรีธรรมราช"
       }
@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.05,
-          9.46667
+          100.80194,
+          13.16167
         ]
       },
       "properties": {
         "date": "12/20/2026",
         "metric": "max_temp",
-        "value": 29.3,
-        "station": "เกาะสมุย",
-        "province": "สุราษฎร์ธานี"
+        "value": 33.8,
+        "station": "เกาะสีชัง",
+        "province": "ชลบุรี"
       }
     },
     {

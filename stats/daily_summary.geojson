@@ -1479,6 +1479,57 @@
         "station": "นครศรีธรรมราช",
         "province": "นครศรีธรรมราช"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.77361,
+          17.44306
+        ]
+      },
+      "properties": {
+        "date": "12/22/2026",
+        "metric": "min_temp",
+        "value": 13.4,
+        "station": "นครพนม สกษ.",
+        "province": "นครพนม"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.05,
+          9.46667
+        ]
+      },
+      "properties": {
+        "date": "12/22/2026",
+        "metric": "max_temp",
+        "value": 28.1,
+        "station": "เกาะสมุย",
+        "province": "สุราษฎร์ธานี"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.60769,
+          7.18211
+        ]
+      },
+      "properties": {
+        "date": "12/22/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 14.0,
+        "station": "สงขลา",
+        "province": "สงขลา"
+      }
     }
   ]
 }

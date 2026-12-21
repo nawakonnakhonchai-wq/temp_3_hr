@@ -13,7 +13,7 @@
       "properties": {
         "date": "11/21/2026",
         "metric": "min_temp",
-        "value": 16.5,
+        "value": 19.4,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.08333,
-          6.65
+          99.61667,
+          7.51667
         ]
       },
       "properties": {
         "date": "12/21/2026",
         "metric": "max_temp",
-        "value": 28.4,
-        "station": "สตูล",
-        "province": "สตูล"
+        "value": 33.1,
+        "station": "ตรัง",
+        "province": "ตรัง"
       }
     },
     {
@@ -1526,7 +1526,7 @@
       "properties": {
         "date": "12/21/2026",
         "metric": "max_rainfall_24hr",
-        "value": 56.9,
+        "value": 57.9,
         "station": "นครศรีธรรมราช",
         "province": "นครศรีธรรมราช"
       }

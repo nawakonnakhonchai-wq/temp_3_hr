@@ -1479,6 +1479,57 @@
         "station": "ภูเก็ต",
         "province": "ภูเก็ต"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.52697,
+          16.48681
+        ]
+      },
+      "properties": {
+        "date": "12/23/2026",
+        "metric": "min_temp",
+        "value": 0.0,
+        "station": "กำแพงเพชร",
+        "province": "กำแพงเพชร"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.60769,
+          7.18211
+        ]
+      },
+      "properties": {
+        "date": "12/23/2026",
+        "metric": "max_temp",
+        "value": 27.8,
+        "station": "สงขลา",
+        "province": "สงขลา"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.4,
+          7.88333
+        ]
+      },
+      "properties": {
+        "date": "12/23/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 31.4,
+        "station": "ภูเก็ต",
+        "province": "ภูเก็ต"
+      }
     }
   ]
 }

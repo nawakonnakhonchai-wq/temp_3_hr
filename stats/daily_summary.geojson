@@ -13,7 +13,7 @@
       "properties": {
         "date": "11/23/2026",
         "metric": "min_temp",
-        "value": 16.5,
+        "value": 19.3,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -40,16 +40,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          101.81667,
-          6.41667
+          100.16667,
+          7.58333
         ]
       },
       "properties": {
         "date": "11/23/2026",
         "metric": "max_rainfall_24hr",
-        "value": 92.6,
-        "station": "นราธิวาส",
-        "province": "นราธิวาส"
+        "value": 65.1,
+        "station": "พัทลุง สกษ.",
+        "province": "พัทลุง"
       }
     },
     {
@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.60769,
-          7.18211
+          100.16667,
+          7.58333
         ]
       },
       "properties": {
         "date": "12/23/2026",
         "metric": "max_temp",
-        "value": 27.8,
-        "station": "สงขลา",
-        "province": "สงขลา"
+        "value": 31.7,
+        "station": "พัทลุง สกษ.",
+        "province": "พัทลุง"
       }
     },
     {

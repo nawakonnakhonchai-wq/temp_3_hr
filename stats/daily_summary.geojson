@@ -6,57 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.04833,
-          19.93139
-        ]
-      },
-      "properties": {
-        "date": "11/24/2026",
-        "metric": "min_temp",
-        "value": 16.8,
-        "station": "ดอยอ่างขาง",
-        "province": "เชียงใหม่"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          101.70722,
-          13.98333
-        ]
-      },
-      "properties": {
-        "date": "11/24/2026",
-        "metric": "max_temp",
-        "value": 32.4,
-        "station": "กบินทร์บุรี",
-        "province": "ปราจีนบุรี"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          101.81667,
-          6.41667
-        ]
-      },
-      "properties": {
-        "date": "11/24/2026",
-        "metric": "max_rainfall_24hr",
-        "value": 54.8,
-        "station": "นราธิวาส",
-        "province": "นราธิวาส"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           98.93333,
           16.75
         ]
@@ -1529,6 +1478,57 @@
         "value": 22.6,
         "station": "พระแสง สอท.",
         "province": "สุราษฎร์ธานี"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.93333,
+          16.75
+        ]
+      },
+      "properties": {
+        "date": "12/25/2026",
+        "metric": "min_temp",
+        "value": 14.8,
+        "station": "ดอยมูเซอร์ สกษ.",
+        "province": "ตาก"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.60611,
+          13.66639
+        ]
+      },
+      "properties": {
+        "date": "12/25/2026",
+        "metric": "max_temp",
+        "value": 28.8,
+        "station": "กรุงเทพฯ บางนา สกษ.",
+        "province": "กรุงเทพมหานคร"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.43333,
+          6.91667
+        ]
+      },
+      "properties": {
+        "date": "12/25/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 8.4,
+        "station": "หาดใหญ่",
+        "province": "สงขลา"
       }
     }
   ]

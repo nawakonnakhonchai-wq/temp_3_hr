@@ -1492,7 +1492,7 @@
       "properties": {
         "date": "12/26/2026",
         "metric": "min_temp",
-        "value": 14.2,
+        "value": 13.3,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -1526,7 +1526,7 @@
       "properties": {
         "date": "12/26/2026",
         "metric": "max_rainfall_24hr",
-        "value": 11.4,
+        "value": 36.5,
         "station": "นครศรีธรรมราช",
         "province": "นครศรีธรรมราช"
       }

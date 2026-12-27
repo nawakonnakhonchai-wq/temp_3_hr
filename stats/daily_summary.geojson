@@ -1479,6 +1479,57 @@
         "station": "ชุมพร",
         "province": "ชุมพร"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.77361,
+          17.44306
+        ]
+      },
+      "properties": {
+        "date": "12/28/2026",
+        "metric": "min_temp",
+        "value": 10.5,
+        "station": "นครพนม สกษ.",
+        "province": "นครพนม"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.08333,
+          6.65
+        ]
+      },
+      "properties": {
+        "date": "12/28/2026",
+        "metric": "max_temp",
+        "value": 28.1,
+        "station": "สตูล",
+        "province": "สตูล"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.94722,
+          8.53778
+        ]
+      },
+      "properties": {
+        "date": "12/28/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 50.0,
+        "station": "นครศรีธรรมราช",
+        "province": "นครศรีธรรมราช"
+      }
     }
   ]
 }

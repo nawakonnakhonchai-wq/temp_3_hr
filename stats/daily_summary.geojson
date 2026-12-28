@@ -23,16 +23,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.61667,
-          7.51667
+          100.56,
+          13.72639
         ]
       },
       "properties": {
         "date": "11/28/2026",
         "metric": "max_temp",
-        "value": 34.7,
-        "station": "ตรัง",
-        "province": "ตรัง"
+        "value": 29.6,
+        "station": "กรุงเทพมหานคร",
+        "province": "กรุงเทพมหานคร"
       }
     },
     {
@@ -40,16 +40,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.94722,
-          8.53778
+          99.15194,
+          9.13556
         ]
       },
       "properties": {
         "date": "11/28/2026",
         "metric": "max_rainfall_24hr",
-        "value": 25.7,
-        "station": "นครศรีธรรมราช",
-        "province": "นครศรีธรรมราช"
+        "value": 22.0,
+        "station": "สุราษฎร์ธานี",
+        "province": "สุราษฎร์ธานี"
       }
     },
     {
@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.08333,
-          6.65
+          98.4,
+          7.88333
         ]
       },
       "properties": {
         "date": "12/28/2026",
         "metric": "max_temp",
-        "value": 28.1,
-        "station": "สตูล",
-        "province": "สตูล"
+        "value": 33.2,
+        "station": "ภูเก็ต",
+        "province": "ภูเก็ต"
       }
     },
     {

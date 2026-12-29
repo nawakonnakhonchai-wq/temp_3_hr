@@ -23,16 +23,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          98.31444,
-          8.145
+          100.56,
+          13.72639
         ]
       },
       "properties": {
         "date": "11/29/2026",
         "metric": "max_temp",
-        "value": 33.3,
-        "station": "ภูเก็ต (ศูนย์ฯ)",
-        "province": "ภูเก็ต"
+        "value": 28.6,
+        "station": "กรุงเทพมหานคร",
+        "province": "กรุงเทพมหานคร"
       }
     },
     {
@@ -1485,16 +1485,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.04833,
-          19.93139
+          103.51672,
+          18.41361
         ]
       },
       "properties": {
         "date": "12/29/2026",
         "metric": "min_temp",
-        "value": 22.4,
-        "station": "ดอยอ่างขาง",
-        "province": "เชียงใหม่"
+        "value": 15.3,
+        "station": "บึงกาฬ",
+        "province": "บึงกาฬ"
       }
     },
     {
@@ -1519,16 +1519,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.43333,
-          6.91667
+          101.81667,
+          6.41667
         ]
       },
       "properties": {
         "date": "12/29/2026",
         "metric": "max_rainfall_24hr",
-        "value": 0.01,
-        "station": "หาดใหญ่",
-        "province": "สงขลา"
+        "value": 3.8,
+        "station": "นราธิวาส",
+        "province": "นราธิวาส"
       }
     }
   ]

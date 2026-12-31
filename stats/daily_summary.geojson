@@ -13,7 +13,7 @@
       "properties": {
         "date": "12/01/2026",
         "metric": "min_temp",
-        "value": 14.1,
+        "value": 15.4,
         "station": "ดอยอ่างขาง",
         "province": "เชียงใหม่"
       }
@@ -40,16 +40,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          99.18847,
-          10.49875
+          100.60769,
+          7.18211
         ]
       },
       "properties": {
         "date": "12/01/2026",
         "metric": "max_rainfall_24hr",
-        "value": 100.7,
-        "station": "ชุมพร",
-        "province": "ชุมพร"
+        "value": 61.2,
+        "station": "สงขลา",
+        "province": "สงขลา"
       }
     },
     {
@@ -1477,6 +1477,57 @@
         "metric": "max_rainfall_24hr",
         "value": 10.6,
         "station": "นครศรีธรรมราช สกษ.",
+        "province": "นครศรีธรรมราช"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.78278,
+          19.87083
+        ]
+      },
+      "properties": {
+        "date": "12/31/2026",
+        "metric": "min_temp",
+        "value": 18.3,
+        "station": "เชียงราย สกษ.",
+        "province": "เชียงราย"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.31444,
+          8.145
+        ]
+      },
+      "properties": {
+        "date": "12/31/2026",
+        "metric": "max_temp",
+        "value": 31.8,
+        "station": "ภูเก็ต (ศูนย์ฯ)",
+        "province": "ภูเก็ต"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.94722,
+          8.53778
+        ]
+      },
+      "properties": {
+        "date": "12/31/2026",
+        "metric": "max_rainfall_24hr",
+        "value": 23.2,
+        "station": "นครศรีธรรมราช",
         "province": "นครศรีธรรมราช"
       }
     }

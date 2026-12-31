@@ -11,57 +11,6 @@
         ]
       },
       "properties": {
-        "date": "12/01/2026",
-        "metric": "min_temp",
-        "value": 15.4,
-        "station": "ดอยอ่างขาง",
-        "province": "เชียงใหม่"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.18333,
-          15.15
-        ]
-      },
-      "properties": {
-        "date": "12/01/2026",
-        "metric": "max_temp",
-        "value": 30.2,
-        "station": "ชัยนาท สกษ.",
-        "province": "ชัยนาท"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.60769,
-          7.18211
-        ]
-      },
-      "properties": {
-        "date": "12/01/2026",
-        "metric": "max_rainfall_24hr",
-        "value": 61.2,
-        "station": "สงขลา",
-        "province": "สงขลา"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          99.04833,
-          19.93139
-        ]
-      },
-      "properties": {
         "date": "12/02/2026",
         "metric": "min_temp",
         "value": 16.0,
@@ -1529,6 +1478,57 @@
         "value": 23.2,
         "station": "นครศรีธรรมราช",
         "province": "นครศรีธรรมราช"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          101.73333,
+          17.45
+        ]
+      },
+      "properties": {
+        "date": "01/01/2027",
+        "metric": "min_temp",
+        "value": 15.8,
+        "station": "เลย",
+        "province": "เลย"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.4,
+          7.88333
+        ]
+      },
+      "properties": {
+        "date": "01/01/2027",
+        "metric": "max_temp",
+        "value": 28.2,
+        "station": "ภูเก็ต",
+        "province": "ภูเก็ต"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.1,
+          17.61667
+        ]
+      },
+      "properties": {
+        "date": "01/01/2027",
+        "metric": "max_rainfall_24hr",
+        "value": 0.0,
+        "station": "อุตรดิตถ์",
+        "province": "อุตรดิตถ์"
       }
     }
   ]

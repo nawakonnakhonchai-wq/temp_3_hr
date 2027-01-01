@@ -1479,6 +1479,57 @@
         "station": "นราธิวาส",
         "province": "นราธิวาส"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.77361,
+          17.44306
+        ]
+      },
+      "properties": {
+        "date": "01/02/2027",
+        "metric": "min_temp",
+        "value": 14.7,
+        "station": "นครพนม สกษ.",
+        "province": "นครพนม"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.05,
+          9.46667
+        ]
+      },
+      "properties": {
+        "date": "01/02/2027",
+        "metric": "max_temp",
+        "value": 28.9,
+        "station": "เกาะสมุย",
+        "province": "สุราษฎร์ธานี"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.60769,
+          7.18211
+        ]
+      },
+      "properties": {
+        "date": "01/02/2027",
+        "metric": "max_rainfall_24hr",
+        "value": 0.2,
+        "station": "สงขลา",
+        "province": "สงขลา"
+      }
     }
   ]
 }

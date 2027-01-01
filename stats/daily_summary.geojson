@@ -11,57 +11,6 @@
         ]
       },
       "properties": {
-        "date": "12/02/2026",
-        "metric": "min_temp",
-        "value": 16.0,
-        "station": "ดอยอ่างขาง",
-        "province": "เชียงใหม่"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.87583,
-          13.07694
-        ]
-      },
-      "properties": {
-        "date": "12/02/2026",
-        "metric": "max_temp",
-        "value": 32.0,
-        "station": "แหลมฉบัง",
-        "province": "ชลบุรี"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          99.18847,
-          10.49875
-        ]
-      },
-      "properties": {
-        "date": "12/02/2026",
-        "metric": "max_rainfall_24hr",
-        "value": 28.2,
-        "station": "ชุมพร",
-        "province": "ชุมพร"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          99.04833,
-          19.93139
-        ]
-      },
-      "properties": {
         "date": "12/03/2026",
         "metric": "min_temp",
         "value": 15.9,
@@ -1502,16 +1451,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          98.4,
-          7.88333
+          100.605,
+          13.91917
         ]
       },
       "properties": {
         "date": "01/01/2027",
         "metric": "max_temp",
-        "value": 28.2,
-        "station": "ภูเก็ต",
-        "province": "ภูเก็ต"
+        "value": 29.1,
+        "station": "สนามบินดอนเมือง",
+        "province": "กรุงเทพมหานคร"
       }
     },
     {
@@ -1519,16 +1468,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.1,
-          17.61667
+          101.81667,
+          6.41667
         ]
       },
       "properties": {
         "date": "01/01/2027",
         "metric": "max_rainfall_24hr",
-        "value": 0.0,
-        "station": "อุตรดิตถ์",
-        "province": "อุตรดิตถ์"
+        "value": 0.6,
+        "station": "นราธิวาส",
+        "province": "นราธิวาส"
       }
     }
   ]

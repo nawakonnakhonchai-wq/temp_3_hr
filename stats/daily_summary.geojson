@@ -1502,16 +1502,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.05,
-          9.46667
+          100.80194,
+          13.16167
         ]
       },
       "properties": {
         "date": "01/02/2027",
         "metric": "max_temp",
-        "value": 28.9,
-        "station": "เกาะสมุย",
-        "province": "สุราษฎร์ธานี"
+        "value": 32.2,
+        "station": "เกาะสีชัง",
+        "province": "ชลบุรี"
       }
     },
     {
@@ -1519,16 +1519,16 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          100.60769,
-          7.18211
+          99.94722,
+          8.53778
         ]
       },
       "properties": {
         "date": "01/02/2027",
         "metric": "max_rainfall_24hr",
-        "value": 0.2,
-        "station": "สงขลา",
-        "province": "สงขลา"
+        "value": 0.6,
+        "station": "นครศรีธรรมราช",
+        "province": "นครศรีธรรมราช"
       }
     }
   ]
